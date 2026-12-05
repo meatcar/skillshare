@@ -1,0 +1,29 @@
+{
+  "name": "skillshare",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vendor agent skills from upstream Git repositories at pinned commits, with local patches",
+  "bin": {
+    "skillshare": "./src/cli.ts"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/skillshare.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint && fallow",
+    "format": "treefmt -q",
+    "check": "bun run typecheck && bun run lint && treefmt --ci"
+  },
+  "devDependencies": {
+    "@tsconfig/bun": "^1.0.10",
+    "@types/bun": "latest",
+    "fallow": "^3.0.0",
+    "oxfmt": "^0.48.0",
+    "oxlint": "^1.63.0",
+    "oxlint-tsgolint": "^7.0.0",
+    "typescript": "^7.0.0"
+  }
+}

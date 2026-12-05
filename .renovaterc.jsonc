@@ -1,0 +1,24 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  // NOTE: after bootstrap-automerge.sh, opt in to github>meatcar/renovate-config:automerge
+  // when that preset is published. See README.md; it is not required yet.
+  "extends": [
+    "github>meatcar/renovate-config",
+    "local>meatcar/skillshare//.agents/sandbox/renovate.jsonc",
+  ],
+  // NOTE: bun2nix uses bun.lock integrity hashes; no extra cache hash to update.
+  "nix": { "enabled": true },
+  "packageRules": [
+    {
+      "matchUpdateTypes": ["minor", "patch"],
+      "matchCurrentVersion": "!/^0/",
+      "automerge": true,
+    },
+    {
+      // NOTE: versions must match nixpkgs.
+      "matchDatasources": ["npm"],
+      "matchPackageNames": ["bun", "@types/bun"],
+      "enabled": false,
+    },
+  ],
+}
