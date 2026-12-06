@@ -17,7 +17,7 @@ No runtime dependencies beyond Bun and the `git` CLI.
 
 ### Issue tracker
 
-Local Markdown in `docs/issues/`; wayfinder maps are files in `docs/explorations/`. See `docs/agents/issue-tracker.md`.
+GitHub Issues on meatcar/skillshare; wayfinder maps are files in `docs/explorations/`. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
@@ -29,7 +29,7 @@ Single-context. See `docs/agents/domain.md`.
 
 ### Delivery
 
-Done when pushed to main; pushing to main needs no approval while private. See `docs/agents/delivery.md`.
+Done when merged to main through a pull request; ask before pushing to main. See `docs/agents/delivery.md`.
 
 ## Principles
 
