@@ -10,7 +10,7 @@ in a lock file so `skillshare check` can verify them offline, for example in CI.
 It runs on [Bun](https://bun.sh) and needs only the `git` CLI.
 
 ```sh
-bun add -d git+https://ampcode.com/@meatcar/skillshare.git#<commit>
+bun add -d git+https://github.com/meatcar/skillshare.git#<commit>
 bunx skillshare vendor
 ```
 
@@ -99,7 +99,7 @@ creating refs and never shallowly, so your repository stays a full clone.
 The same operations are exported for your own scripts, each taking an optional `cwd`:
 
 ```ts
-import { check } from "skillshare";
+import { check } from "@meatcar/skillshare";
 
 const problems = check(); // string[], empty when the vendored skills match the lock
 ```

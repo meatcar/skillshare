@@ -1,5 +1,5 @@
 {
-  "name": "skillshare",
+  "name": "@meatcar/skillshare",
   "version": "0.1.0",
   "private": true,
   "description": "Vendor agent skills from upstream Git repositories at pinned commits, with local patches",
